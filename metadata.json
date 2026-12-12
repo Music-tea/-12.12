@@ -1,0 +1,6 @@
+{
+  "name": "리듬과 박자 연구실",
+  "description": "개념 설명, 실시간 소리 시뮬레이션, 확인 퀴즈, 정리까지 한 번에 학습하는 태블릿 최적화 음악 '리듬과 박자' 단원 학습 앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
