@@ -52,3 +52,5 @@
 | v1.0.0 | 2026-12-12 | 초기 PRD 작성 및 정적 Vite+React+TS 앱 설계, 4차시 교육과정·Web Audio 시뮬레이션·5문항 퀴즈·localStorage 저장·Vercel 정적 배포 설정 구성 | 최초 구축 |
 | v1.0.1 | 2026-12-12 | 4차시 전체 컴포넌트·SVG 악보 기호·Web Audio 엔진·확인 퀴즈 20문항 구현 완료 및 TypeScript 린트·`npm run build`(`dist/`) 정적 빌드 검증 완료 | 빌드 확인 완료 |
 | v1.0.2 | 2026-12-12 | Vercel 배포 시 `vite@8`과 충돌하던 `esbuild@^0.25.0` 및 미사용 서버/AI 패키지(`express`, `tsx`, `dotenv`, `@google/genai` 등)를 `package.json`에서 제거하여 `ERESOLVE` 오류 해결 | Vercel 빌드 수정 |
+| v1.0.3 | 2026-12-12 | 상단 브랜드명 및 페이지 타이틀을 `리듬과 박자 연구실(노쌤)`으로 변경 | 사용자 요청 반영 |
+| v1.0.4 | 2026-12-12 | 저장소 루트에 프로젝트 소개, 차시 구성, 로컬 실행·빌드 및 Vercel 배포 방법을 담은 `README.md` 추가 | 문서화 |

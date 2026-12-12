@@ -165,7 +165,7 @@ export default function App() {
             }}
             className="text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap shrink-0"
           >
-            리듬과 박자 연구실
+            리듬과 박자 연구실(노쌤)
           </a>
 
           {/* Zone 2: Clean Single-line Lesson Tabs */}
